@@ -17,7 +17,7 @@ classifiers = [
 ]
 dependencies = [
     "docopt==0.6.*",
-    "arcgis>=2.4.2,<3",
+    "arcgis>=2.4.4,<3",
     "agrc-supervisor==3.0.*",
 ]
 
